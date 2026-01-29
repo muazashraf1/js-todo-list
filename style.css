@@ -91,3 +91,68 @@ th {
 .delete:hover {
   background-color: rgba(255, 0, 0, 0.737);
 }
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .main-container {
+    width: 90%;
+    padding: 30px;
+  }
+
+  .container-head input {
+    font-size: 18px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .container-head {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .container-head input {
+    width: 100%;
+    font-size: 16px;
+  }
+
+  .btn {
+    width: 48%;
+    font-size: 14px;
+  }
+
+  table {
+    font-size: 14px;
+  }
+
+  th,
+  td {
+    padding: 8px;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  body {
+    padding: 10px;
+  }
+
+  .main-container {
+    padding: 20px;
+  }
+
+  .btn {
+    width: 100%;
+  }
+
+  table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}
